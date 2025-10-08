@@ -1,0 +1,18 @@
+<table>
+    <thead>
+        <tr>
+            <th>Nome</th>
+            <th>nota1</th>
+            <th>nota2</th>
+            <th>Média</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr *ngFor="let a of alunos">
+            <td>{{a.nome}}</td>
+            <td>{{a.nota1}}</td>
+            <td>{{a.nota2}}</td>
+            <td>{{a | media}}</td>
+        </tr>
+    </tbody>
+</table>
