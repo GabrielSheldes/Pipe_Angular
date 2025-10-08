@@ -24,4 +24,8 @@ export class PipeComponente {
     {'nome': 'nicolas', 'nota1':10, 'nota2': 10},
   ];
 
+  meses: any = [
+    {'Nome': 'Marcos', 'Janeiro': 45.450.00, }
+  ]
+
 }

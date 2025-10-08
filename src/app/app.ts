@@ -7,7 +7,7 @@ import { MediaPipe } from './pipe/media-pipe';
 @Component({
   standalone: true,
   selector: 'app-root',
-  imports: [RouterOutlet, PipeComponente, MediaPipe],
+  imports: [RouterOutlet, PipeComponente,],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
